@@ -16,6 +16,8 @@ Central repository for personal Antigravity (`agy`) agent skills. Stores reusabl
 - **`project-standards`** — Enforce standard project setup (GitHub repo, unit tests with 80% coverage, Makefile, structured `README.md`, and `CHANGELOG.md`).
 - **`python-project`** — Python project conventions using `uv`, `pytest` (`pytest-cov`), and `ruff`.
 - **`flask-project`** — Flask application structure, Bootstrap-first light/dark themes, reusable Jinja2 templates/macros, and SQLAlchemy CRUD.
+- **`version-names`** — Read unused version names from a file, mark them as `[USED]`, include `#` comments as `CHANGELOG.md` context, and update `README.md`, `CHANGELOG.md`, and git tag messages.
+- **`todo-runner`** — Discover `TODO` statements across files and/or tasks in `todo.txt`, complete them, and erase completed `TODO` tags and `todo.txt` entries once done.
 
 # Development
 
@@ -26,7 +28,7 @@ Central repository for personal Antigravity (`agy`) agent skills. Stores reusabl
 ## Setup and Installation
 1. Clone this repository:
    ```bash
-   git clone <repo-url> ~/Projects/agy-skills
+   git clone https://github.com/charles-burrell-3/agy-skills.git ~/Projects/agy-skills
    cd ~/Projects/agy-skills
    ```
 2. Install/sync the skills into your global Antigravity config (`~/.gemini/config/skills/`):

@@ -10,3 +10,5 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 - Initial repository structure with `Makefile`, `README.md`, `.gitignore`, and `CHANGELOG.md`.
 - Added global skills: `commit-push-pr`, `project-standards`, `python-project`, and `flask-project`.
+- Added `version-names` skill for reading version names from a file, marking used entries, using `#` inline comments as changelog context, and updating `README.md`, `CHANGELOG.md`, and git tag messages.
+- Added `todo-runner` skill for discovering `TODO` statements and `todo.txt` tasks, completing them, and erasing completed tags and entries.

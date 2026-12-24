@@ -1,0 +1,27 @@
+Anansi # West African trickster spider god associated with stories, wisdom, and cunning.
+Baal # Ancient Canaanite storm and fertility god associated with rain and agriculture.
+Cernunnos # Celtic horned god of nature, animals, fertility, and the wild.
+Dionysus # Greek god of wine, revelry, theater, and ecstatic celebration.
+Ereshkigal # Mesopotamian goddess and ruler of the underworld.
+Freya # Norse goddess of love, beauty, fertility, magic, and battle.
+Gaia # Greek primordial goddess embodying the Earth itself.
+Horus # Egyptian falcon-headed god of kingship, the sky, and protection.
+Isis # Egyptian goddess of magic, motherhood, healing, and protection.
+Janus # Roman god of beginnings, endings, transitions, and doorways.
+Kali # Hindu goddess of destruction, transformation, and empowerment.
+Loki # Norse trickster god known for mischief, shape-shifting, and cunning.
+Morrigan # Celtic goddess of war, fate, prophecy, and sovereignty.
+Njord # Norse god of the sea, sailing, fishing, wealth, and prosperity.
+Osiris # Egyptian god of the underworld, resurrection, and the afterlife.
+Pan # Greek god of shepherds, wilderness, and rustic music.
+Quetzalcoatl # Aztec feathered-serpent god of wisdom, wind, learning, and creation.
+Ra # Egyptian sun god and supreme deity of many Egyptian traditions.
+Set # Egyptian god of storms, chaos, deserts, and disorder.
+Tyr # Norse god of justice, law, honor, and heroic sacrifice.
+Utu # Mesopotamian sun god associated with justice, truth, and righteous judgment.
+Varuna # Hindu god of cosmic order, truth, oaths, and celestial waters.
+Wotan # Germanic name for Odin, chief god of wisdom, war, and magic.
+Xango # Yoruba god of thunder, lightning, fire, and royal authority.
+Ymir # Primordial giant in Norse mythology from whose body the world was formed.
+Zambi # Bantu creator god associated with creation and the origin of life.
+
