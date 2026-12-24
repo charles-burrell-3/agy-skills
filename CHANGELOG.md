@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [v1.0.0] - 2026-12-23 (Anansi)
+
+> *Anansi — West African trickster spider god associated with stories, wisdom, and cunning.*
+
 ### Added
 - Initial repository structure with `Makefile`, `README.md`, `.gitignore`, and `CHANGELOG.md`.
 - Added global skills: `commit-push-pr`, `project-standards`, `python-project`, and `flask-project`.
