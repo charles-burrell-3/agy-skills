@@ -2,6 +2,9 @@
 
 # Details
 
+## Version
+v1.0.0 (Anansi)
+
 ## Developer
 Charles Burrell
 
