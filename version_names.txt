@@ -1,4 +1,4 @@
-Anansi # West African trickster spider god associated with stories, wisdom, and cunning.
+[USED v1.0.0] Anansi # West African trickster spider god associated with stories, wisdom, and cunning.
 Baal # Ancient Canaanite storm and fertility god associated with rain and agriculture.
 Cernunnos # Celtic horned god of nature, animals, fertility, and the wild.
 Dionysus # Greek god of wine, revelry, theater, and ecstatic celebration.
