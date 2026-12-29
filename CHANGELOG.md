@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+- Added `.githooks/pre-push` git hook to enforce branch naming matching `^(feature|fix|documentation|cleanup)\/[a-z0-9._-]+$`.
+- Added `hooks` target to `Makefile` to configure `core.hooksPath` and wired it into `make update`.
+
+### Changed
+- Updated `project-standards` skill and `README.md` to require and document the `pre-push` branch-naming git hook.
+
 ## [v1.0.0] - 2026-12-23 (Anansi)
 
 > *Anansi — West African trickster spider god associated with stories, wisdom, and cunning.*
