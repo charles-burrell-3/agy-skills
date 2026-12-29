@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [v1.1.0] - 2026-12-29 (Baal)
+
+> *Baal — Ancient Canaanite storm and fertility god associated with rain and agriculture.*
+
 ### Added
 - Added `.githooks/pre-push` git hook to enforce branch naming matching `^(feature|fix|documentation|cleanup)\/[a-z0-9._-]+$`.
 - Added `hooks` target to `Makefile` to configure `core.hooksPath` and wired it into `make update`.

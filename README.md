@@ -3,7 +3,7 @@
 # Details
 
 ## Version
-v1.0.0 (Anansi)
+v1.1.0 (Baal)
 
 ## Developer
 Charles Burrell
