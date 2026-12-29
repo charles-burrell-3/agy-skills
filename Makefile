@@ -1,6 +1,6 @@
 GLOBAL_SKILLS_DIR := $(HOME)/.gemini/config/skills
 
-.PHONY: install update run test lint
+.PHONY: install update hooks run test lint
 
 install:
 	@mkdir -p "$(GLOBAL_SKILLS_DIR)"
@@ -11,7 +11,12 @@ install:
 		echo "Installed skill: $$name -> $(GLOBAL_SKILLS_DIR)/$$name"; \
 	done
 
-update: install
+update: install hooks
+
+hooks:
+	@chmod +x .githooks/pre-push
+	@git config core.hooksPath .githooks
+	@echo "Configured git hooks path -> .githooks"
 
 run:
 	@echo "Skills in repository:"
@@ -41,4 +46,7 @@ lint:
 	exit $$status
 
 test: lint
-	@echo "All skill definitions validated successfully."
+	@if [ ! -x .githooks/pre-push ]; then \
+		echo "ERROR: .githooks/pre-push is missing or not executable"; exit 1; \
+	fi
+	@echo "All skill definitions and git hooks validated successfully."
